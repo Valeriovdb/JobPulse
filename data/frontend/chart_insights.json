@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-11-27T17:21:15.719300+00:00",
-  "data_version": "sha256:8ec550313f31623c",
+  "generated_at": "2026-11-30T20:05:13.719626+00:00",
+  "data_version": "sha256:a0633d48b02e73d2",
   "charts": {
     "german_requirement": {
       "title": "German requirements vary across roles",
       "subtitle": "The market is split \u2014 both language-open and German-required roles are common.",
       "source": "fallback",
-      "generated_at": "2026-11-27T17:21:05.425936+00:00",
+      "generated_at": "2026-11-30T20:05:03.036211+00:00",
       "model": null
     },
     "pm_type": {
-      "title": "Growth PM roles lead the market",
-      "subtitle": "Growth PM profiles are the most in-demand PM type right now.",
+      "title": "PM demand is spread across role types",
+      "subtitle": "Openings are distributed across several PM types, with no single category strongly dominant.",
       "source": "fallback",
-      "generated_at": "2026-11-27T17:21:07.031430+00:00",
+      "generated_at": "2026-11-30T20:05:04.617534+00:00",
       "model": null
     },
     "seniority": {
-      "title": "Hiring skews toward experienced roles",
-      "subtitle": "Most active roles target senior profiles, with limited entry-level demand.",
+      "title": "Hiring is spread across multiple levels",
+      "subtitle": "No single seniority group clearly dominates the current market.",
       "source": "fallback",
-      "generated_at": "2026-11-27T17:21:08.592695+00:00",
+      "generated_at": "2026-11-30T20:05:06.061846+00:00",
       "model": null
     },
     "work_mode": {
       "title": "Remote work is widely available",
-      "subtitle": "Around 33% of roles offer full remote flexibility \u2014 high for a Berlin-focused search.",
+      "subtitle": "Around 39% of roles offer full remote flexibility \u2014 high for a Berlin-focused search.",
       "source": "fallback",
-      "generated_at": "2026-11-27T17:21:09.981674+00:00",
+      "generated_at": "2026-11-30T20:05:07.494560+00:00",
       "model": null
     },
     "location": {
-      "title": "Remote roles are a meaningful share",
-      "subtitle": "33% of openings are available outside Berlin, broadening access for remote candidates.",
+      "title": "Roles are heavily concentrated in Berlin",
+      "subtitle": "74% of positions are Berlin-based, with limited availability elsewhere.",
       "source": "fallback",
-      "generated_at": "2026-11-27T17:21:11.428283+00:00",
+      "generated_at": "2026-11-30T20:05:09.040224+00:00",
       "model": null
     },
     "ai": {
       "title": "AI focus remains a niche requirement",
       "subtitle": "AI-specific roles are present but represent a small share of the market at 0%.",
       "source": "fallback",
-      "generated_at": "2026-11-27T17:21:12.800020+00:00",
+      "generated_at": "2026-11-30T20:05:10.535150+00:00",
       "model": null
     },
     "industry": {
       "title": "PM demand spans multiple industries",
       "subtitle": "Hiring is spread across industries with no single sector strongly dominant.",
       "source": "fallback",
-      "generated_at": "2026-11-27T17:21:14.326159+00:00",
+      "generated_at": "2026-11-30T20:05:12.097880+00:00",
       "model": null
     }
   }

@@ -2,87 +2,83 @@
   "seniority": [
     {
       "label": "mid",
-      "count": 15
+      "count": 9
     },
     {
       "label": "mid_senior",
-      "count": 5
+      "count": 3
     },
     {
       "label": "senior",
-      "count": 22
+      "count": 7
     },
     {
       "label": "lead",
-      "count": 8
-    },
-    {
-      "label": "staff",
       "count": 1
     },
     {
       "label": "unknown",
-      "count": 7
+      "count": 3
     }
   ],
   "work_mode": [
     {
       "label": "unknown",
-      "count": 27
+      "count": 10
     },
     {
       "label": "remote",
-      "count": 19
+      "count": 9
     },
     {
       "label": "hybrid",
-      "count": 6
-    },
-    {
-      "label": "onsite",
-      "count": 4
+      "count": 2
     },
     {
       "label": "hybrid_3d",
-      "count": 2
+      "count": 1
+    },
+    {
+      "label": "hybrid_2d",
+      "count": 1
     }
   ],
   "language": [
     {
       "label": "en",
-      "count": 40
+      "count": 12
     },
     {
       "label": "de",
-      "count": 16
+      "count": 10
     },
     {
       "label": "unknown",
-      "count": 2
+      "count": 1
     }
   ],
   "german_requirement": [
     {
       "label": "unclassified",
-      "count": 58
+      "count": 23
     }
   ],
   "pm_type": [
     {
       "label": "technical",
-      "count": 2
+      "count": 3
     },
     {
-      "label": "customer_facing",
-      "count": 6
+      "label": "platform",
+      "count": 3
     },
     {
       "label": "data_ai",
-      "count": 2
+      "count": 1
     },
     {
       "label": "growth",
-      "count": 12
+      "count": 1
     }
   ],
   "industry": [],
@@ -90,19 +86,19 @@
   "visa_sponsorship": [
     {
       "label": "unclear",
-      "count": 58
+      "count": 23
     }
   ],
   "relocation_support": [
     {
       "label": "unclear",
-      "count": 58
+      "count": 23
     }
   ],
   "domain_req_strength": [
     {
       "label": "unclear",
-      "count": 58
+      "count": 23
     }
   ],
   "domain_req_breakdown": [],
@@ -110,7 +106,7 @@
   "industry_experience_bubble": [],
   "years_experience": {},
   "ai": {
-    "n_enriched": 22,
+    "n_enriched": 8,
     "n_ai_focus": 0,
     "n_ai_skills": 0,
     "ai_focus_pct": 0,
@@ -119,89 +115,29 @@
   "source": [
     {
       "label": "jsearch",
-      "count": 42
+      "count": 16
     },
     {
       "label": "arbeitnow",
-      "count": 10
+      "count": 4
     },
     {
       "label": "ats",
-      "count": 6
+      "count": 3
     }
   ],
   "companies": {
     "top20": [
       {
-        "label": "Americana Restaurants",
-        "count": 4
-      },
-      {
-        "label": "Hiring & apply",
-        "count": 3
-      },
-      {
-        "label": "N26",
-        "count": 3
-      },
-      {
-        "label": "Progyny",
+        "label": "Famedly GmbH",
         "count": 2
       },
       {
-        "label": "XTB online trading",
-        "count": 2
-      },
-      {
-        "label": "Geotab",
-        "count": 2
-      },
-      {
-        "label": "Bitpanda",
-        "count": 2
-      },
-      {
-        "label": "enersis europe",
-        "count": 2
-      },
-      {
-        "label": "Riverty",
-        "count": 2
+        "label": "Raisin",
+        "count": 1
       },
       {
         "label": "Scalable Capital",
-        "count": 2
-      },
-      {
-        "label": "intercom",
-        "count": 2
-      },
-      {
-        "label": "Neobankbeat",
-        "count": 1
-      },
-      {
-        "label": "RecNow GmbH",
-        "count": 1
-      },
-      {
-        "label": "Nmi",
-        "count": 1
-      },
-      {
-        "label": "Voize",
-        "count": 1
-      },
-      {
-        "label": "epilot GmbH",
-        "count": 1
-      },
-      {
-        "label": "DEMV Systems Gmbh",
-        "count": 1
-      },
-      {
-        "label": "Bling",
         "count": 1
       },
       {
@@ -209,13 +145,73 @@
         "count": 1
       },
       {
-        "label": "Raisin",
+        "label": "Updike eCom GmbH",
+        "count": 1
+      },
+      {
+        "label": "Acodis AG",
+        "count": 1
+      },
+      {
+        "label": "didaris Philipp H\u00fcbner",
+        "count": 1
+      },
+      {
+        "label": "Simba Computer Systeme GmbH",
+        "count": 1
+      },
+      {
+        "label": "Pegel",
+        "count": 1
+      },
+      {
+        "label": "Instaffo",
+        "count": 1
+      },
+      {
+        "label": "Passionfroot",
+        "count": 1
+      },
+      {
+        "label": "Clariant",
+        "count": 1
+      },
+      {
+        "label": "UMB AG",
+        "count": 1
+      },
+      {
+        "label": "Komax",
+        "count": 1
+      },
+      {
+        "label": "Cozero",
+        "count": 1
+      },
+      {
+        "label": "develop",
+        "count": 1
+      },
+      {
+        "label": "Hiring & apply",
+        "count": 1
+      },
+      {
+        "label": "Arise GmbH",
+        "count": 1
+      },
+      {
+        "label": "WIBU-SYSTEMS AG",
+        "count": 1
+      },
+      {
+        "label": "Snowflake",
         "count": 1
       }
     ],
-    "n_companies": 43,
-    "top10_share": 24,
-    "top10_pct": 41,
-    "multi_hiring": 11
+    "n_companies": 22,
+    "top10_share": 11,
+    "top10_pct": 48,
+    "multi_hiring": 1
   }
 }
