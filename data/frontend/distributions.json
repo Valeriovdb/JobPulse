@@ -6,51 +6,51 @@
     },
     {
       "label": "mid_senior",
-      "count": 3
+      "count": 2
     },
     {
       "label": "senior",
-      "count": 7
+      "count": 9
     },
     {
       "label": "lead",
       "count": 1
     },
     {
+      "label": "principal",
+      "count": 2
+    },
+    {
       "label": "unknown",
-      "count": 3
+      "count": 2
     }
   ],
   "work_mode": [
     {
       "label": "unknown",
-      "count": 10
+      "count": 17
     },
     {
       "label": "remote",
-      "count": 9
-    },
-    {
-      "label": "hybrid",
-      "count": 2
+      "count": 6
     },
     {
       "label": "hybrid_3d",
       "count": 1
     },
     {
-      "label": "hybrid_2d",
+      "label": "hybrid",
       "count": 1
     }
   ],
   "language": [
     {
       "label": "en",
-      "count": 12
+      "count": 17
     },
     {
       "label": "de",
-      "count": 10
+      "count": 7
     },
     {
       "label": "unknown",
@@ -60,25 +60,25 @@
   "german_requirement": [
     {
       "label": "unclassified",
-      "count": 23
+      "count": 25
     }
   ],
   "pm_type": [
     {
       "label": "technical",
-      "count": 3
+      "count": 4
     },
     {
       "label": "platform",
-      "count": 3
+      "count": 4
     },
     {
       "label": "data_ai",
-      "count": 1
+      "count": 2
     },
     {
       "label": "growth",
-      "count": 1
+      "count": 2
     }
   ],
   "industry": [],
@@ -86,19 +86,19 @@
   "visa_sponsorship": [
     {
       "label": "unclear",
-      "count": 23
+      "count": 25
     }
   ],
   "relocation_support": [
     {
       "label": "unclear",
-      "count": 23
+      "count": 25
     }
   ],
   "domain_req_strength": [
     {
       "label": "unclear",
-      "count": 23
+      "count": 25
     }
   ],
   "domain_req_breakdown": [],
@@ -106,7 +106,7 @@
   "industry_experience_bubble": [],
   "years_experience": {},
   "ai": {
-    "n_enriched": 8,
+    "n_enriched": 12,
     "n_ai_focus": 0,
     "n_ai_skills": 0,
     "ai_focus_pct": 0,
@@ -115,7 +115,7 @@
   "source": [
     {
       "label": "jsearch",
-      "count": 16
+      "count": 18
     },
     {
       "label": "arbeitnow",
@@ -129,51 +129,47 @@
   "companies": {
     "top20": [
       {
-        "label": "Famedly GmbH",
+        "label": "SEDIWORK",
         "count": 2
       },
       {
-        "label": "Raisin",
+        "label": "Future Demand",
         "count": 1
       },
       {
-        "label": "Scalable Capital",
+        "label": "UNITY Consulting & Innovation",
         "count": 1
       },
       {
-        "label": "SumUp",
+        "label": "Skdse",
         "count": 1
       },
       {
-        "label": "Updike eCom GmbH",
+        "label": "Kranus Health GmbH",
         "count": 1
       },
       {
-        "label": "Acodis AG",
+        "label": "Snowflake",
         "count": 1
       },
       {
-        "label": "didaris Philipp H\u00fcbner",
+        "label": "Eye Security GmbH",
         "count": 1
       },
       {
-        "label": "Simba Computer Systeme GmbH",
+        "label": "ablefy GmbH",
         "count": 1
       },
       {
-        "label": "Pegel",
+        "label": "Shine Germany GmbH",
         "count": 1
       },
       {
-        "label": "Instaffo",
+        "label": "Pflegia",
         "count": 1
       },
       {
-        "label": "Passionfroot",
-        "count": 1
-      },
-      {
-        "label": "Clariant",
+        "label": "Cozero",
         "count": 1
       },
       {
@@ -185,7 +181,23 @@
         "count": 1
       },
       {
-        "label": "Cozero",
+        "label": "Raisin",
+        "count": 1
+      },
+      {
+        "label": "Scalable Capital",
+        "count": 1
+      },
+      {
+        "label": "Atlassian",
+        "count": 1
+      },
+      {
+        "label": "SumUp",
+        "count": 1
+      },
+      {
+        "label": "Acodis AG",
         "count": 1
       },
       {
@@ -193,25 +205,13 @@
         "count": 1
       },
       {
-        "label": "Hiring & apply",
-        "count": 1
-      },
-      {
-        "label": "Arise GmbH",
-        "count": 1
-      },
-      {
-        "label": "WIBU-SYSTEMS AG",
-        "count": 1
-      },
-      {
-        "label": "Snowflake",
+        "label": "Simba Computer Systeme GmbH",
         "count": 1
       }
     ],
-    "n_companies": 22,
+    "n_companies": 24,
     "top10_share": 11,
-    "top10_pct": 48,
+    "top10_pct": 44,
     "multi_hiring": 1
   }
 }
