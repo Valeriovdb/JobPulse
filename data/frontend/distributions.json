@@ -1,56 +1,64 @@
 {
   "seniority": [
     {
+      "label": "junior",
+      "count": 2
+    },
+    {
       "label": "mid",
-      "count": 9
+      "count": 15
     },
     {
       "label": "mid_senior",
-      "count": 2
+      "count": 4
     },
     {
       "label": "senior",
-      "count": 9
+      "count": 21
     },
     {
       "label": "lead",
-      "count": 1
+      "count": 3
     },
     {
       "label": "principal",
-      "count": 2
+      "count": 3
     },
     {
       "label": "unknown",
-      "count": 2
+      "count": 7
     }
   ],
   "work_mode": [
     {
       "label": "unknown",
-      "count": 17
+      "count": 34
     },
     {
       "label": "remote",
+      "count": 12
+    },
+    {
+      "label": "hybrid",
       "count": 6
     },
     {
       "label": "hybrid_3d",
-      "count": 1
+      "count": 3
     },
     {
-      "label": "hybrid",
+      "label": "onsite",
       "count": 1
     }
   ],
   "language": [
     {
       "label": "en",
-      "count": 17
+      "count": 38
     },
     {
       "label": "de",
-      "count": 7
+      "count": 17
     },
     {
       "label": "unknown",
@@ -60,25 +68,29 @@
   "german_requirement": [
     {
       "label": "unclassified",
-      "count": 25
+      "count": 56
     }
   ],
   "pm_type": [
     {
       "label": "technical",
-      "count": 4
+      "count": 7
+    },
+    {
+      "label": "customer_facing",
+      "count": 1
     },
     {
       "label": "platform",
-      "count": 4
+      "count": 9
     },
     {
       "label": "data_ai",
-      "count": 2
+      "count": 3
     },
     {
       "label": "growth",
-      "count": 2
+      "count": 6
     }
   ],
   "industry": [],
@@ -86,19 +98,19 @@
   "visa_sponsorship": [
     {
       "label": "unclear",
-      "count": 25
+      "count": 56
     }
   ],
   "relocation_support": [
     {
       "label": "unclear",
-      "count": 25
+      "count": 56
     }
   ],
   "domain_req_strength": [
     {
       "label": "unclear",
-      "count": 25
+      "count": 56
     }
   ],
   "domain_req_breakdown": [],
@@ -106,7 +118,7 @@
   "industry_experience_bubble": [],
   "years_experience": {},
   "ai": {
-    "n_enriched": 12,
+    "n_enriched": 26,
     "n_ai_focus": 0,
     "n_ai_skills": 0,
     "ai_focus_pct": 0,
@@ -115,11 +127,11 @@
   "source": [
     {
       "label": "jsearch",
-      "count": 18
+      "count": 46
     },
     {
       "label": "arbeitnow",
-      "count": 4
+      "count": 7
     },
     {
       "label": "ats",
@@ -130,10 +142,42 @@
     "top20": [
       {
         "label": "SEDIWORK",
-        "count": 2
+        "count": 3
       },
       {
         "label": "Future Demand",
+        "count": 2
+      },
+      {
+        "label": "Snowflake",
+        "count": 2
+      },
+      {
+        "label": "Kranus Health GmbH",
+        "count": 2
+      },
+      {
+        "label": "Shine Germany GmbH",
+        "count": 2
+      },
+      {
+        "label": "ablefy GmbH",
+        "count": 2
+      },
+      {
+        "label": "Updike eCom GmbH",
+        "count": 2
+      },
+      {
+        "label": "bunch GmbH",
+        "count": 2
+      },
+      {
+        "label": "develop",
+        "count": 2
+      },
+      {
+        "label": "UMB AG",
         "count": 1
       },
       {
@@ -141,27 +185,7 @@
         "count": 1
       },
       {
-        "label": "Skdse",
-        "count": 1
-      },
-      {
-        "label": "Kranus Health GmbH",
-        "count": 1
-      },
-      {
-        "label": "Snowflake",
-        "count": 1
-      },
-      {
         "label": "Eye Security GmbH",
-        "count": 1
-      },
-      {
-        "label": "ablefy GmbH",
-        "count": 1
-      },
-      {
-        "label": "Shine Germany GmbH",
         "count": 1
       },
       {
@@ -169,15 +193,7 @@
         "count": 1
       },
       {
-        "label": "Cozero",
-        "count": 1
-      },
-      {
-        "label": "UMB AG",
-        "count": 1
-      },
-      {
-        "label": "Komax",
+        "label": "Skdse",
         "count": 1
       },
       {
@@ -185,7 +201,7 @@
         "count": 1
       },
       {
-        "label": "Scalable Capital",
+        "label": "Komax",
         "count": 1
       },
       {
@@ -193,25 +209,21 @@
         "count": 1
       },
       {
-        "label": "SumUp",
+        "label": "Cozero",
         "count": 1
       },
       {
-        "label": "Acodis AG",
+        "label": "Tether Operations Limited",
         "count": 1
       },
       {
-        "label": "develop",
-        "count": 1
-      },
-      {
-        "label": "Simba Computer Systeme GmbH",
+        "label": "Bling.de",
         "count": 1
       }
     ],
-    "n_companies": 24,
-    "top10_share": 11,
-    "top10_pct": 44,
-    "multi_hiring": 1
+    "n_companies": 46,
+    "top10_share": 20,
+    "top10_pct": 36,
+    "multi_hiring": 9
   }
 }
