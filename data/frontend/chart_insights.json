@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-03T08:51:44.864525+00:00",
-  "data_version": "sha256:05f3a4852e341b68",
+  "generated_at": "2026-12-04T15:46:54.606538+00:00",
+  "data_version": "sha256:056944221a4e160b",
   "charts": {
     "german_requirement": {
       "title": "German requirements vary across roles",
       "subtitle": "The market is split \u2014 both language-open and German-required roles are common.",
       "source": "fallback",
-      "generated_at": "2026-12-03T08:51:34.350751+00:00",
+      "generated_at": "2026-12-04T15:46:43.749423+00:00",
       "model": null
     },
     "pm_type": {
       "title": "PM demand is spread across role types",
       "subtitle": "Openings are distributed across several PM types, with no single category strongly dominant.",
       "source": "fallback",
-      "generated_at": "2026-12-03T08:51:35.876963+00:00",
+      "generated_at": "2026-12-04T15:46:45.269567+00:00",
       "model": null
     },
     "seniority": {
       "title": "Hiring skews toward experienced roles",
       "subtitle": "Most active roles target senior profiles, with limited entry-level demand.",
       "source": "fallback",
-      "generated_at": "2026-12-03T08:51:37.385312+00:00",
+      "generated_at": "2026-12-04T15:46:46.854636+00:00",
       "model": null
     },
     "work_mode": {
       "title": "Work style is evenly split",
       "subtitle": "Remote, hybrid, and on-site roles are all represented in the current market.",
       "source": "fallback",
-      "generated_at": "2026-12-03T08:51:38.914317+00:00",
+      "generated_at": "2026-12-04T15:46:48.420097+00:00",
       "model": null
     },
     "location": {
       "title": "Roles are heavily concentrated in Berlin",
-      "subtitle": "79% of positions are Berlin-based, with limited availability elsewhere.",
+      "subtitle": "89% of positions are Berlin-based, with limited availability elsewhere.",
       "source": "fallback",
-      "generated_at": "2026-12-03T08:51:40.401960+00:00",
+      "generated_at": "2026-12-04T15:46:49.941679+00:00",
       "model": null
     },
     "ai": {
       "title": "AI focus remains a niche requirement",
       "subtitle": "AI-specific roles are present but represent a small share of the market at 0%.",
       "source": "fallback",
-      "generated_at": "2026-12-03T08:51:41.835553+00:00",
+      "generated_at": "2026-12-04T15:46:51.509978+00:00",
       "model": null
     },
     "industry": {
       "title": "PM demand spans multiple industries",
       "subtitle": "Hiring is spread across industries with no single sector strongly dominant.",
       "source": "fallback",
-      "generated_at": "2026-12-03T08:51:43.360250+00:00",
+      "generated_at": "2026-12-04T15:46:53.206828+00:00",
       "model": null
     }
   }

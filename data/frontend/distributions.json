@@ -6,15 +6,15 @@
     },
     {
       "label": "mid",
-      "count": 15
+      "count": 14
     },
     {
       "label": "mid_senior",
-      "count": 4
+      "count": 3
     },
     {
       "label": "senior",
-      "count": 21
+      "count": 20
     },
     {
       "label": "lead",
@@ -22,29 +22,29 @@
     },
     {
       "label": "principal",
-      "count": 3
+      "count": 1
     },
     {
       "label": "unknown",
-      "count": 7
+      "count": 8
     }
   ],
   "work_mode": [
     {
       "label": "unknown",
-      "count": 34
-    },
-    {
-      "label": "remote",
-      "count": 12
+      "count": 32
     },
     {
       "label": "hybrid",
-      "count": 6
+      "count": 11
+    },
+    {
+      "label": "remote",
+      "count": 7
     },
     {
       "label": "hybrid_3d",
-      "count": 3
+      "count": 2
     },
     {
       "label": "onsite",
@@ -54,11 +54,11 @@
   "language": [
     {
       "label": "en",
-      "count": 38
+      "count": 37
     },
     {
       "label": "de",
-      "count": 17
+      "count": 15
     },
     {
       "label": "unknown",
@@ -68,13 +68,13 @@
   "german_requirement": [
     {
       "label": "unclassified",
-      "count": 56
+      "count": 53
     }
   ],
   "pm_type": [
     {
       "label": "technical",
-      "count": 7
+      "count": 4
     },
     {
       "label": "customer_facing",
@@ -82,15 +82,15 @@
     },
     {
       "label": "platform",
-      "count": 9
+      "count": 8
     },
     {
       "label": "data_ai",
-      "count": 3
+      "count": 2
     },
     {
       "label": "growth",
-      "count": 6
+      "count": 9
     }
   ],
   "industry": [],
@@ -98,19 +98,19 @@
   "visa_sponsorship": [
     {
       "label": "unclear",
-      "count": 56
+      "count": 53
     }
   ],
   "relocation_support": [
     {
       "label": "unclear",
-      "count": 56
+      "count": 53
     }
   ],
   "domain_req_strength": [
     {
       "label": "unclear",
-      "count": 56
+      "count": 53
     }
   ],
   "domain_req_breakdown": [],
@@ -118,7 +118,7 @@
   "industry_experience_bubble": [],
   "years_experience": {},
   "ai": {
-    "n_enriched": 26,
+    "n_enriched": 24,
     "n_ai_focus": 0,
     "n_ai_skills": 0,
     "ai_focus_pct": 0,
@@ -127,11 +127,11 @@
   "source": [
     {
       "label": "jsearch",
-      "count": 46
+      "count": 45
     },
     {
       "label": "arbeitnow",
-      "count": 7
+      "count": 5
     },
     {
       "label": "ats",
@@ -141,11 +141,11 @@
   "companies": {
     "top20": [
       {
-        "label": "SEDIWORK",
-        "count": 3
+        "label": "Shine Germany GmbH",
+        "count": 2
       },
       {
-        "label": "Future Demand",
+        "label": "Bonial",
         "count": 2
       },
       {
@@ -153,15 +153,11 @@
         "count": 2
       },
       {
-        "label": "Kranus Health GmbH",
+        "label": "Mercor",
         "count": 2
       },
       {
-        "label": "Shine Germany GmbH",
-        "count": 2
-      },
-      {
-        "label": "ablefy GmbH",
+        "label": "Future Demand",
         "count": 2
       },
       {
@@ -169,47 +165,11 @@
         "count": 2
       },
       {
-        "label": "bunch GmbH",
+        "label": "kleinanzeigen.de GmbH",
         "count": 2
       },
       {
-        "label": "develop",
-        "count": 2
-      },
-      {
-        "label": "UMB AG",
-        "count": 1
-      },
-      {
-        "label": "UNITY Consulting & Innovation",
-        "count": 1
-      },
-      {
-        "label": "Eye Security GmbH",
-        "count": 1
-      },
-      {
-        "label": "Pflegia",
-        "count": 1
-      },
-      {
-        "label": "Skdse",
-        "count": 1
-      },
-      {
-        "label": "Raisin",
-        "count": 1
-      },
-      {
-        "label": "Komax",
-        "count": 1
-      },
-      {
-        "label": "Atlassian",
-        "count": 1
-      },
-      {
-        "label": "Cozero",
+        "label": "freenow",
         "count": 1
       },
       {
@@ -217,13 +177,53 @@
         "count": 1
       },
       {
+        "label": "SumUp",
+        "count": 1
+      },
+      {
+        "label": "Scalable Capital",
+        "count": 1
+      },
+      {
         "label": "Bling.de",
+        "count": 1
+      },
+      {
+        "label": "planetlabs",
+        "count": 1
+      },
+      {
+        "label": "Raisin",
+        "count": 1
+      },
+      {
+        "label": "SPREAD GmbH",
+        "count": 1
+      },
+      {
+        "label": "ablefy GmbH",
+        "count": 1
+      },
+      {
+        "label": "zollsoft GmbH",
+        "count": 1
+      },
+      {
+        "label": "Mittiq",
+        "count": 1
+      },
+      {
+        "label": "Taxfix",
+        "count": 1
+      },
+      {
+        "label": "Statista",
         "count": 1
       }
     ],
     "n_companies": 46,
-    "top10_share": 20,
-    "top10_pct": 36,
-    "multi_hiring": 9
+    "top10_share": 17,
+    "top10_pct": 32,
+    "multi_hiring": 7
   }
 }
