@@ -1,80 +1,72 @@
 {
   "seniority": [
     {
-      "label": "junior",
-      "count": 2
-    },
-    {
       "label": "mid",
-      "count": 14
+      "count": 8
     },
     {
       "label": "mid_senior",
-      "count": 3
+      "count": 1
     },
     {
       "label": "senior",
-      "count": 20
+      "count": 8
     },
     {
       "label": "lead",
-      "count": 3
+      "count": 1
     },
     {
-      "label": "principal",
+      "label": "staff",
+      "count": 1
+    },
+    {
+      "label": "group",
       "count": 1
     },
     {
       "label": "unknown",
-      "count": 8
+      "count": 1
     }
   ],
   "work_mode": [
     {
       "label": "unknown",
-      "count": 32
+      "count": 13
     },
     {
       "label": "hybrid",
-      "count": 11
-    },
-    {
-      "label": "remote",
       "count": 7
     },
     {
-      "label": "hybrid_3d",
-      "count": 2
-    },
-    {
-      "label": "onsite",
+      "label": "remote",
       "count": 1
     }
   ],
   "language": [
     {
       "label": "en",
-      "count": 37
+      "count": 14
     },
     {
       "label": "de",
-      "count": 15
+      "count": 5
     },
     {
       "label": "unknown",
-      "count": 1
+      "count": 2
     }
   ],
   "german_requirement": [
     {
       "label": "unclassified",
-      "count": 53
+      "count": 21
     }
   ],
   "pm_type": [
     {
       "label": "technical",
-      "count": 4
+      "count": 2
     },
     {
       "label": "customer_facing",
@@ -82,15 +74,15 @@
     },
     {
       "label": "platform",
-      "count": 8
+      "count": 1
     },
     {
       "label": "data_ai",
-      "count": 2
+      "count": 1
     },
     {
       "label": "growth",
-      "count": 9
+      "count": 6
     }
   ],
   "industry": [],
@@ -98,19 +90,19 @@
   "visa_sponsorship": [
     {
       "label": "unclear",
-      "count": 53
+      "count": 21
     }
   ],
   "relocation_support": [
     {
       "label": "unclear",
-      "count": 53
+      "count": 21
     }
   ],
   "domain_req_strength": [
     {
       "label": "unclear",
-      "count": 53
+      "count": 21
     }
   ],
   "domain_req_breakdown": [],
@@ -118,7 +110,7 @@
   "industry_experience_bubble": [],
   "years_experience": {},
   "ai": {
-    "n_enriched": 24,
+    "n_enriched": 11,
     "n_ai_focus": 0,
     "n_ai_skills": 0,
     "ai_focus_pct": 0,
@@ -127,11 +119,11 @@
   "source": [
     {
       "label": "jsearch",
-      "count": 45
+      "count": 11
     },
     {
       "label": "arbeitnow",
-      "count": 5
+      "count": 7
     },
     {
       "label": "ats",
@@ -141,43 +133,19 @@
   "companies": {
     "top20": [
       {
-        "label": "Shine Germany GmbH",
+        "label": "Gigs",
         "count": 2
       },
       {
-        "label": "Bonial",
+        "label": "Liqid Lig",
         "count": 2
       },
       {
-        "label": "Snowflake",
-        "count": 2
-      },
-      {
-        "label": "Mercor",
-        "count": 2
-      },
-      {
-        "label": "Future Demand",
-        "count": 2
-      },
-      {
-        "label": "Updike eCom GmbH",
-        "count": 2
-      },
-      {
-        "label": "kleinanzeigen.de GmbH",
-        "count": 2
-      },
-      {
-        "label": "freenow",
+        "label": "Raisin",
         "count": 1
       },
       {
-        "label": "Tether Operations Limited",
-        "count": 1
-      },
-      {
-        "label": "SumUp",
+        "label": "Delivery Hero",
         "count": 1
       },
       {
@@ -185,45 +153,65 @@
         "count": 1
       },
       {
-        "label": "Bling.de",
+        "label": "Trusted Shops SE (DE)",
         "count": 1
       },
       {
-        "label": "planetlabs",
+        "label": "Alpas",
         "count": 1
       },
       {
-        "label": "Raisin",
+        "label": "TechBiz Global GmbH",
         "count": 1
       },
       {
-        "label": "SPREAD GmbH",
+        "label": "Personio",
         "count": 1
       },
       {
-        "label": "ablefy GmbH",
+        "label": "Amprion",
         "count": 1
       },
       {
-        "label": "zollsoft GmbH",
+        "label": "PSI Software",
         "count": 1
       },
       {
-        "label": "Mittiq",
+        "label": "Digitale Leute School",
         "count": 1
       },
       {
-        "label": "Taxfix",
+        "label": "Snowflake",
         "count": 1
       },
       {
-        "label": "Statista",
+        "label": "1KOMMA5\u00b0",
+        "count": 1
+      },
+      {
+        "label": "Databricks",
+        "count": 1
+      },
+      {
+        "label": "Jobspreader",
+        "count": 1
+      },
+      {
+        "label": "HomeToGo Group Talent Acquisition",
+        "count": 1
+      },
+      {
+        "label": "Pegel",
+        "count": 1
+      },
+      {
+        "label": "50Hertz Transmission GmbH",
         "count": 1
       }
     ],
-    "n_companies": 46,
-    "top10_share": 17,
-    "top10_pct": 32,
-    "multi_hiring": 7
+    "n_companies": 19,
+    "top10_share": 12,
+    "top10_pct": 57,
+    "multi_hiring": 2
   }
 }
