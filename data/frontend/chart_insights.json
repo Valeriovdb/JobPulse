@@ -1,55 +1,55 @@
 {
-  "generated_at": "2026-12-08T19:25:57.886832+00:00",
-  "data_version": "sha256:cb9950a3b52433ed",
+  "generated_at": "2026-12-09T22:14:53.454822+00:00",
+  "data_version": "sha256:42c366767acb3adc",
   "charts": {
     "german_requirement": {
-      "title": "German requirements vary across roles",
-      "subtitle": "The market is split \u2014 both language-open and German-required roles are common.",
-      "source": "fallback",
-      "generated_at": "2026-12-08T19:25:47.263433+00:00",
-      "model": null
+      "title": "German Language Requirement Dominates Job Landscape",
+      "subtitle": "A significant portion of roles remains unclassified, highlighting accessibility challenges.",
+      "source": "llm",
+      "generated_at": "2026-12-09T22:14:46.303078+00:00",
+      "model": "gpt-4o-mini"
     },
     "pm_type": {
-      "title": "Growth PM roles lead the market",
-      "subtitle": "Growth PM profiles are the most in-demand PM type right now.",
-      "source": "fallback",
-      "generated_at": "2026-12-08T19:25:48.834481+00:00",
-      "model": null
+      "title": "Core and Growth PMs Hold Equal Influence",
+      "subtitle": "A balanced pattern reveals no significant dominance between Core and Growth PM roles.",
+      "source": "llm",
+      "generated_at": "2026-12-09T22:14:47.321821+00:00",
+      "model": "gpt-4o-mini"
     },
     "seniority": {
-      "title": "Hiring is spread across multiple levels",
-      "subtitle": "No single seniority group clearly dominates the current market.",
-      "source": "fallback",
-      "generated_at": "2026-12-08T19:25:50.300515+00:00",
-      "model": null
+      "title": "Mid-level Roles Lead in Seniority Mix",
+      "subtitle": "Mid-level positions account for 40% of the workforce, while senior roles make up 46%.",
+      "source": "llm",
+      "generated_at": "2026-12-09T22:14:48.281796+00:00",
+      "model": "gpt-4o-mini"
     },
     "work_mode": {
-      "title": "Work style is evenly split",
-      "subtitle": "Remote, hybrid, and on-site roles are all represented in the current market.",
-      "source": "fallback",
-      "generated_at": "2026-12-08T19:25:51.804317+00:00",
-      "model": null
+      "title": "Hybrid Work Model Prevails in Current Landscape",
+      "subtitle": "Flexibility dominates with a significant preference for hybrid arrangements over remote and onsite options.",
+      "source": "llm",
+      "generated_at": "2026-12-09T22:14:49.396400+00:00",
+      "model": "gpt-4o-mini"
     },
     "location": {
-      "title": "Roles are heavily concentrated in Berlin",
-      "subtitle": "95% of positions are Berlin-based, with limited availability elsewhere.",
-      "source": "fallback",
-      "generated_at": "2026-12-08T19:25:53.279301+00:00",
-      "model": null
+      "title": "Berlin Dominates Job Market Concentration",
+      "subtitle": "A staggering majority of opportunities are concentrated in Berlin, limiting remote access significantly.",
+      "source": "llm",
+      "generated_at": "2026-12-09T22:14:50.334243+00:00",
+      "model": "gpt-4o-mini"
     },
     "ai": {
-      "title": "AI focus remains a niche requirement",
-      "subtitle": "AI-specific roles are present but represent a small share of the market at 0%.",
-      "source": "fallback",
-      "generated_at": "2026-12-08T19:25:54.864497+00:00",
-      "model": null
+      "title": "AI Expertise is Now Mainstream in Job Market",
+      "subtitle": "36% of roles demand AI as a core responsibility or skill.",
+      "source": "llm",
+      "generated_at": "2026-12-09T22:14:51.281971+00:00",
+      "model": "gpt-4o-mini"
     },
     "industry": {
-      "title": "PM demand spans multiple industries",
-      "subtitle": "Hiring is spread across industries with no single sector strongly dominant.",
-      "source": "fallback",
-      "generated_at": "2026-12-08T19:25:56.290000+00:00",
-      "model": null
+      "title": "Industry Roles Exhibit Equal Representation",
+      "subtitle": "All sectors maintain a balanced presence, though unclassified roles raise concerns about accessibility.",
+      "source": "llm",
+      "generated_at": "2026-12-09T22:14:52.084272+00:00",
+      "model": "gpt-4o-mini"
     }
   }
 }

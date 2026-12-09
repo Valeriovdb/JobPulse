@@ -1,27 +1,35 @@
 {
   "seniority": [
     {
+      "label": "junior",
+      "count": 1
+    },
+    {
       "label": "mid",
-      "count": 8
+      "count": 15
     },
     {
       "label": "mid_senior",
-      "count": 1
+      "count": 2
     },
     {
       "label": "senior",
-      "count": 8
+      "count": 12
     },
     {
       "label": "lead",
-      "count": 1
+      "count": 2
     },
     {
       "label": "staff",
-      "count": 1
+      "count": 2
     },
     {
       "label": "group",
+      "count": 1
+    },
+    {
+      "label": "principal",
       "count": 1
     },
     {
@@ -31,26 +39,34 @@
   ],
   "work_mode": [
     {
-      "label": "unknown",
-      "count": 13
+      "label": "hybrid",
+      "count": 14
     },
     {
-      "label": "hybrid",
+      "label": "unknown",
+      "count": 12
+    },
+    {
+      "label": "onsite",
       "count": 7
     },
     {
       "label": "remote",
-      "count": 1
+      "count": 2
+    },
+    {
+      "label": "hybrid_2d",
+      "count": 2
     }
   ],
   "language": [
     {
       "label": "en",
-      "count": 14
+      "count": 23
     },
     {
       "label": "de",
-      "count": 5
+      "count": 12
     },
     {
       "label": "unknown",
@@ -60,70 +76,300 @@
   "german_requirement": [
     {
       "label": "unclassified",
-      "count": 21
+      "count": 20
+    },
+    {
+      "label": "must",
+      "count": 9
+    },
+    {
+      "label": "not_mentioned",
+      "count": 5
+    },
+    {
+      "label": "plus",
+      "count": 3
     }
   ],
   "pm_type": [
     {
+      "label": "core_pm",
+      "count": 6
+    },
+    {
       "label": "technical",
-      "count": 2
+      "count": 5
     },
     {
       "label": "customer_facing",
-      "count": 1
+      "count": 5
     },
     {
       "label": "platform",
-      "count": 1
+      "count": 2
     },
     {
       "label": "data_ai",
-      "count": 1
+      "count": 3
     },
     {
       "label": "growth",
       "count": 6
+    },
+    {
+      "label": "internal_ops",
+      "count": 1
     }
   ],
   "industry": [],
-  "industry_normalized": [],
+  "industry_normalized": [
+    {
+      "label": "fintech_payments",
+      "count": 5
+    },
+    {
+      "label": "other",
+      "count": 5
+    },
+    {
+      "label": "saas_b2b_software",
+      "count": 2
+    },
+    {
+      "label": "consumer_apps",
+      "count": 1
+    },
+    {
+      "label": "hrtech_future_of_work",
+      "count": 1
+    },
+    {
+      "label": "ecommerce_marketplace",
+      "count": 1
+    },
+    {
+      "label": "mobility_automotive",
+      "count": 1
+    },
+    {
+      "label": "cybersecurity",
+      "count": 1
+    }
+  ],
   "visa_sponsorship": [
     {
       "label": "unclear",
-      "count": 21
+      "count": 35
+    },
+    {
+      "label": "no",
+      "count": 2
     }
   ],
   "relocation_support": [
     {
       "label": "unclear",
-      "count": 21
+      "count": 35
+    },
+    {
+      "label": "no",
+      "count": 2
     }
   ],
   "domain_req_strength": [
     {
       "label": "unclear",
-      "count": 21
+      "count": 20
+    },
+    {
+      "label": "hard",
+      "count": 12
+    },
+    {
+      "label": "soft",
+      "count": 4
+    },
+    {
+      "label": "none",
+      "count": 1
     }
   ],
-  "domain_req_breakdown": [],
-  "seniority_experience_bubble": [],
-  "industry_experience_bubble": [],
-  "years_experience": {},
+  "domain_req_breakdown": [
+    {
+      "domain": "fintech",
+      "hard": 3,
+      "soft": 1,
+      "total": 4
+    },
+    {
+      "domain": "ai_ml_data_products",
+      "hard": 3,
+      "soft": 0,
+      "total": 3
+    },
+    {
+      "domain": "payments",
+      "hard": 2,
+      "soft": 0,
+      "total": 2
+    },
+    {
+      "domain": "consumer_digital_products",
+      "hard": 1,
+      "soft": 0,
+      "total": 1
+    },
+    {
+      "domain": "ecommerce_marketplace",
+      "hard": 1,
+      "soft": 0,
+      "total": 1
+    },
+    {
+      "domain": "healthtech",
+      "hard": 1,
+      "soft": 0,
+      "total": 1
+    },
+    {
+      "domain": "mobility_automotive",
+      "hard": 1,
+      "soft": 0,
+      "total": 1
+    },
+    {
+      "domain": "saas_b2b_software",
+      "hard": 0,
+      "soft": 1,
+      "total": 1
+    }
+  ],
+  "seniority_experience_bubble": [
+    {
+      "seniority": "junior",
+      "years_min": 0.0,
+      "count": 1
+    },
+    {
+      "seniority": "lead",
+      "years_min": 5.0,
+      "count": 1
+    },
+    {
+      "seniority": "mid",
+      "years_min": 2.0,
+      "count": 1
+    },
+    {
+      "seniority": "mid",
+      "years_min": 5.0,
+      "count": 3
+    },
+    {
+      "seniority": "mid",
+      "years_min": 10.0,
+      "count": 1
+    },
+    {
+      "seniority": "mid_senior",
+      "years_min": 3.0,
+      "count": 1
+    },
+    {
+      "seniority": "senior",
+      "years_min": 5.0,
+      "count": 1
+    },
+    {
+      "seniority": "staff",
+      "years_min": 6.0,
+      "count": 1
+    }
+  ],
+  "industry_experience_bubble": [
+    {
+      "industry": "cybersecurity",
+      "years_min": 5.0,
+      "count": 1
+    },
+    {
+      "industry": "ecommerce_marketplace",
+      "years_min": 5.0,
+      "count": 1
+    },
+    {
+      "industry": "fintech_payments",
+      "years_min": 5.0,
+      "count": 2
+    },
+    {
+      "industry": "hrtech_future_of_work",
+      "years_min": 6.0,
+      "count": 1
+    },
+    {
+      "industry": "mobility_automotive",
+      "years_min": 5.0,
+      "count": 1
+    },
+    {
+      "industry": "other",
+      "years_min": 0.0,
+      "count": 1
+    },
+    {
+      "industry": "other",
+      "years_min": 2.0,
+      "count": 1
+    },
+    {
+      "industry": "other",
+      "years_min": 10.0,
+      "count": 1
+    },
+    {
+      "industry": "saas_b2b_software",
+      "years_min": 3.0,
+      "count": 1
+    }
+  ],
+  "years_experience": {
+    "median": 5.0,
+    "buckets": [
+      {
+        "label": "0-2",
+        "count": 2
+      },
+      {
+        "label": "3-5",
+        "count": 6
+      },
+      {
+        "label": "6-8",
+        "count": 1
+      },
+      {
+        "label": "9+",
+        "count": 1
+      }
+    ],
+    "n_extractable": 10
+  },
   "ai": {
-    "n_enriched": 11,
-    "n_ai_focus": 0,
-    "n_ai_skills": 0,
-    "ai_focus_pct": 0,
-    "ai_skills_pct": 0
+    "n_enriched": 28,
+    "n_ai_focus": 10,
+    "n_ai_skills": 10,
+    "ai_focus_pct": 36,
+    "ai_skills_pct": 36
   },
   "source": [
     {
       "label": "jsearch",
-      "count": 11
+      "count": 23
     },
     {
       "label": "arbeitnow",
-      "count": 7
+      "count": 11
     },
     {
       "label": "ats",
@@ -133,19 +379,35 @@
   "companies": {
     "top20": [
       {
-        "label": "Gigs",
-        "count": 2
-      },
-      {
         "label": "Liqid Lig",
         "count": 2
       },
       {
-        "label": "Raisin",
-        "count": 1
+        "label": "Gigs",
+        "count": 2
       },
       {
-        "label": "Delivery Hero",
+        "label": "Snowflake",
+        "count": 2
+      },
+      {
+        "label": "1KOMMA5\u00b0",
+        "count": 2
+      },
+      {
+        "label": "Amprion",
+        "count": 2
+      },
+      {
+        "label": "Personio",
+        "count": 2
+      },
+      {
+        "label": "50Hertz Transmission GmbH",
+        "count": 2
+      },
+      {
+        "label": "TechBiz Global GmbH",
         "count": 1
       },
       {
@@ -153,23 +415,7 @@
         "count": 1
       },
       {
-        "label": "Trusted Shops SE (DE)",
-        "count": 1
-      },
-      {
         "label": "Alpas",
-        "count": 1
-      },
-      {
-        "label": "TechBiz Global GmbH",
-        "count": 1
-      },
-      {
-        "label": "Personio",
-        "count": 1
-      },
-      {
-        "label": "Amprion",
         "count": 1
       },
       {
@@ -177,15 +423,15 @@
         "count": 1
       },
       {
+        "label": "Delivery Hero",
+        "count": 1
+      },
+      {
         "label": "Digitale Leute School",
         "count": 1
       },
       {
-        "label": "Snowflake",
-        "count": 1
-      },
-      {
-        "label": "1KOMMA5\u00b0",
+        "label": "Trusted Shops SE (DE)",
         "count": 1
       },
       {
@@ -205,13 +451,17 @@
         "count": 1
       },
       {
-        "label": "50Hertz Transmission GmbH",
+        "label": "Raisin",
+        "count": 1
+      },
+      {
+        "label": "Pflegia",
         "count": 1
       }
     ],
-    "n_companies": 19,
-    "top10_share": 12,
-    "top10_pct": 57,
-    "multi_hiring": 2
+    "n_companies": 30,
+    "top10_share": 17,
+    "top10_pct": 46,
+    "multi_hiring": 7
   }
 }
