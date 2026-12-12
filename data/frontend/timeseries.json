@@ -3896,7 +3896,7 @@
     },
     {
       "date": "2026-06-30",
-      "count": 6
+      "count": 7
     },
     {
       "date": "2026-07-01",
@@ -4013,10 +4013,6 @@
     {
       "date": "2026-12-08",
       "count": 2
-    },
-    {
-      "date": "2026-12-10",
-      "count": 1
     }
   ],
   "active_per_day": [
@@ -4109,7 +4105,7 @@
     "median_days": 1,
     "mean_days": 6.7,
     "pct_gone_week": 83,
-    "n_inactive": 999
+    "n_inactive": 1000
   },
   "seniority_mix": {
     "dates": [
