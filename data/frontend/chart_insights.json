@@ -1,55 +1,55 @@
 {
-  "generated_at": "2026-12-12T00:20:56.167318+00:00",
-  "data_version": "sha256:76e8f5c7c08bf2ad",
+  "generated_at": "2026-12-16T02:53:39.366933+00:00",
+  "data_version": "sha256:50ae48f358aee224",
   "charts": {
     "german_requirement": {
-      "title": "German Language Requirement Dominates Job Market",
-      "subtitle": "A significant portion of roles remains unclassified, highlighting accessibility challenges for non-German speakers.",
+      "title": "German Language Requirement Creates Significant Accessibility Barrier",
+      "subtitle": "Nearly half of roles demand German, leaving a substantial gap for non-German speakers.",
       "source": "llm",
-      "generated_at": "2026-12-12T00:20:49.935463+00:00",
+      "generated_at": "2026-12-16T02:53:33.374191+00:00",
       "model": "gpt-4o-mini"
     },
     "pm_type": {
-      "title": "PM demand is spread across role types",
-      "subtitle": "Openings are distributed across several PM types, with no single category strongly dominant.",
-      "source": "fallback",
-      "generated_at": "2026-12-12T00:20:50.956826+00:00",
-      "model": null
+      "title": "Core PMs Dominate Role Landscape",
+      "subtitle": "A significant gap exists between Core PMs and Customer-facing PMs, highlighting an imbalance in role accessibility.",
+      "source": "llm",
+      "generated_at": "2026-12-16T02:53:34.270594+00:00",
+      "model": "gpt-4o-mini"
     },
     "seniority": {
-      "title": "Senior Roles Dominate Workforce Composition",
-      "subtitle": "More than half of the workforce consists of senior-level positions, indicating a senior-heavy environment.",
+      "title": "Mid-level Roles Are Most Prevalent",
+      "subtitle": "Senior positions are underrepresented, with no junior roles present.",
       "source": "llm",
-      "generated_at": "2026-12-12T00:20:52.129624+00:00",
+      "generated_at": "2026-12-16T02:53:35.137871+00:00",
       "model": "gpt-4o-mini"
     },
     "work_mode": {
-      "title": "On-site Work Dominates with Limited Remote Options",
-      "subtitle": "A significant majority of roles require on-site presence, with minimal flexibility for remote work.",
+      "title": "Hybrid Work Model Dominates Employee Preferences",
+      "subtitle": "A significant portion of the workforce favors a flexible hybrid approach over fully remote or onsite arrangements.",
       "source": "llm",
-      "generated_at": "2026-12-12T00:20:53.087296+00:00",
+      "generated_at": "2026-12-16T02:53:36.000068+00:00",
       "model": "gpt-4o-mini"
     },
     "location": {
       "title": "Berlin Dominates Job Market Concentration",
-      "subtitle": "All opportunities are concentrated in Berlin, with no remote options available.",
+      "subtitle": "A significant majority of opportunities are concentrated in Berlin, limiting remote access.",
       "source": "llm",
-      "generated_at": "2026-12-12T00:20:53.752088+00:00",
+      "generated_at": "2026-12-16T02:53:36.888220+00:00",
       "model": "gpt-4o-mini"
     },
     "ai": {
       "title": "AI Expertise is Becoming Mainstream in Job Market",
-      "subtitle": "Nearly half of roles demand AI as a core responsibility, indicating high demand for AI skills.",
+      "subtitle": "39% of roles require AI as a core responsibility, indicating high demand for AI skills.",
       "source": "llm",
-      "generated_at": "2026-12-12T00:20:54.477429+00:00",
+      "generated_at": "2026-12-16T02:53:37.752829+00:00",
       "model": "gpt-4o-mini"
     },
     "industry": {
-      "title": "Industry Roles Exhibit Equal Representation Across Sectors",
-      "subtitle": "No single sector dominates, but unclassified roles limit overall accessibility.",
-      "source": "llm",
-      "generated_at": "2026-12-12T00:20:55.357474+00:00",
-      "model": "gpt-4o-mini"
+      "title": "PM demand spans multiple industries",
+      "subtitle": "Hiring is spread across industries with no single sector strongly dominant.",
+      "source": "fallback",
+      "generated_at": "2026-12-16T02:53:38.565521+00:00",
+      "model": null
     }
   }
 }
