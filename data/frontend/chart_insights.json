@@ -1,55 +1,55 @@
 {
-  "generated_at": "2026-12-16T02:53:39.366933+00:00",
-  "data_version": "sha256:50ae48f358aee224",
+  "generated_at": "2026-12-16T17:53:27.351752+00:00",
+  "data_version": "sha256:f5bff3327e3f6ddb",
   "charts": {
     "german_requirement": {
-      "title": "German Language Requirement Creates Significant Accessibility Barrier",
-      "subtitle": "Nearly half of roles demand German, leaving a substantial gap for non-German speakers.",
+      "title": "German Language Requirement Creates Significant Job Barriers",
+      "subtitle": "A majority of positions demand German proficiency, limiting accessibility for non-German speakers.",
       "source": "llm",
-      "generated_at": "2026-12-16T02:53:33.374191+00:00",
+      "generated_at": "2026-12-16T17:53:19.858402+00:00",
       "model": "gpt-4o-mini"
     },
     "pm_type": {
-      "title": "Core PMs Dominate Role Landscape",
-      "subtitle": "A significant gap exists between Core PMs and Customer-facing PMs, highlighting an imbalance in role accessibility.",
+      "title": "Core PMs Dominate with Notable Technical Gap",
+      "subtitle": "A significant concentration in Core PM roles highlights an 8-point disparity with Technical PMs.",
       "source": "llm",
-      "generated_at": "2026-12-16T02:53:34.270594+00:00",
+      "generated_at": "2026-12-16T17:53:21.101490+00:00",
       "model": "gpt-4o-mini"
     },
     "seniority": {
-      "title": "Mid-level Roles Are Most Prevalent",
-      "subtitle": "Senior positions are underrepresented, with no junior roles present.",
-      "source": "llm",
-      "generated_at": "2026-12-16T02:53:35.137871+00:00",
-      "model": "gpt-4o-mini"
+      "title": "Hiring is spread across multiple levels",
+      "subtitle": "No single seniority group clearly dominates the current market.",
+      "source": "fallback",
+      "generated_at": "2026-12-16T17:53:22.135153+00:00",
+      "model": null
     },
     "work_mode": {
-      "title": "Hybrid Work Model Dominates Employee Preferences",
-      "subtitle": "A significant portion of the workforce favors a flexible hybrid approach over fully remote or onsite arrangements.",
+      "title": "Remote and Hybrid Work Modes Are Equally Preferred",
+      "subtitle": "Flexibility is key, with significant interest in remote and hybrid options.",
       "source": "llm",
-      "generated_at": "2026-12-16T02:53:36.000068+00:00",
+      "generated_at": "2026-12-16T17:53:23.075529+00:00",
       "model": "gpt-4o-mini"
     },
     "location": {
       "title": "Berlin Dominates Job Market Concentration",
-      "subtitle": "A significant majority of opportunities are concentrated in Berlin, limiting remote access.",
+      "subtitle": "A significant majority of opportunities are concentrated in Berlin, with remote options remaining limited.",
       "source": "llm",
-      "generated_at": "2026-12-16T02:53:36.888220+00:00",
+      "generated_at": "2026-12-16T17:53:23.963317+00:00",
       "model": "gpt-4o-mini"
     },
     "ai": {
       "title": "AI Expertise is Becoming Mainstream in Job Market",
-      "subtitle": "39% of roles require AI as a core responsibility, indicating high demand for AI skills.",
+      "subtitle": "Nearly half of roles demand AI as a core responsibility, indicating high demand for AI skills.",
       "source": "llm",
-      "generated_at": "2026-12-16T02:53:37.752829+00:00",
+      "generated_at": "2026-12-16T17:53:25.442723+00:00",
       "model": "gpt-4o-mini"
     },
     "industry": {
-      "title": "PM demand spans multiple industries",
-      "subtitle": "Hiring is spread across industries with no single sector strongly dominant.",
-      "source": "fallback",
-      "generated_at": "2026-12-16T02:53:38.565521+00:00",
-      "model": null
+      "title": "Industry Roles Exhibit Equal Representation Across Sectors",
+      "subtitle": "No single sector dominates, but unclassified roles limit overall accessibility.",
+      "source": "llm",
+      "generated_at": "2026-12-16T17:53:26.339490+00:00",
+      "model": "gpt-4o-mini"
     }
   }
 }

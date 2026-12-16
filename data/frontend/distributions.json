@@ -2,41 +2,45 @@
   "seniority": [
     {
       "label": "mid",
-      "count": 7
+      "count": 15
     },
     {
       "label": "mid_senior",
-      "count": 1
+      "count": 2
     },
     {
       "label": "senior",
-      "count": 7
+      "count": 11
     },
     {
       "label": "lead",
+      "count": 2
+    },
+    {
+      "label": "staff",
       "count": 1
     },
     {
       "label": "unknown",
-      "count": 4
+      "count": 8
     }
   ],
   "work_mode": [
     {
-      "label": "unknown",
-      "count": 6
-    },
-    {
       "label": "remote",
-      "count": 5
+      "count": 12
     },
     {
       "label": "hybrid",
-      "count": 5
+      "count": 11
+    },
+    {
+      "label": "unknown",
+      "count": 10
     },
     {
       "label": "onsite",
-      "count": 4
+      "count": 6
     },
     {
       "label": "hybrid_2d",
@@ -46,47 +50,47 @@
   "language": [
     {
       "label": "en",
-      "count": 11
-    },
-    {
-      "label": "unknown",
-      "count": 5
+      "count": 22
     },
     {
       "label": "de",
+      "count": 13
+    },
+    {
+      "label": "unknown",
       "count": 5
     }
   ],
   "german_requirement": [
     {
       "label": "must",
-      "count": 10
+      "count": 20
+    },
+    {
+      "label": "not_mentioned",
+      "count": 13
     },
     {
       "label": "unclassified",
       "count": 5
     },
     {
-      "label": "not_mentioned",
-      "count": 5
-    },
-    {
       "label": "plus",
-      "count": 1
+      "count": 2
     }
   ],
   "pm_type": [
     {
       "label": "core_pm",
-      "count": 7
+      "count": 15
     },
     {
       "label": "technical",
-      "count": 4
+      "count": 12
     },
     {
       "label": "customer_facing",
-      "count": 5
+      "count": 7
     },
     {
       "label": "platform",
@@ -95,24 +99,36 @@
     {
       "label": "data_ai",
       "count": 1
+    },
+    {
+      "label": "internal_ops",
+      "count": 1
     }
   ],
   "industry": [],
   "industry_normalized": [
     {
       "label": "other",
-      "count": 6
+      "count": 13
     },
     {
       "label": "consumer_apps",
-      "count": 3
+      "count": 6
     },
     {
       "label": "fintech_payments",
-      "count": 2
+      "count": 4
+    },
+    {
+      "label": "mobility_automotive",
+      "count": 4
     },
     {
       "label": "healthtech_biotech",
+      "count": 4
+    },
+    {
+      "label": "saas_b2b_software",
       "count": 2
     },
     {
@@ -120,42 +136,38 @@
       "count": 1
     },
     {
-      "label": "mobility_automotive",
-      "count": 1
-    },
-    {
-      "label": "saas_b2b_software",
+      "label": "ecommerce_marketplace",
       "count": 1
     }
   ],
   "visa_sponsorship": [
     {
       "label": "unclear",
-      "count": 20
+      "count": 37
     },
     {
       "label": "no",
-      "count": 1
+      "count": 3
     }
   ],
   "relocation_support": [
     {
       "label": "unclear",
-      "count": 19
-    },
-    {
-      "label": "yes",
-      "count": 1
+      "count": 34
     },
     {
       "label": "no",
-      "count": 1
+      "count": 4
+    },
+    {
+      "label": "yes",
+      "count": 2
     }
   ],
   "domain_req_strength": [
     {
       "label": "hard",
-      "count": 13
+      "count": 25
     },
     {
       "label": "unclear",
@@ -163,34 +175,46 @@
     },
     {
       "label": "none",
-      "count": 2
+      "count": 5
     },
     {
       "label": "soft",
-      "count": 1
+      "count": 5
     }
   ],
   "domain_req_breakdown": [
     {
       "domain": "healthtech",
       "hard": 1,
-      "soft": 1,
+      "soft": 2,
+      "total": 3
+    },
+    {
+      "domain": "consumer_digital_products",
+      "hard": 2,
+      "soft": 0,
       "total": 2
     },
     {
       "domain": "ai_ml_data_products",
-      "hard": 1,
+      "hard": 2,
       "soft": 0,
-      "total": 1
-    },
-    {
-      "domain": "consumer_digital_products",
-      "hard": 1,
-      "soft": 0,
-      "total": 1
+      "total": 2
     },
     {
       "domain": "fintech",
+      "hard": 1,
+      "soft": 1,
+      "total": 2
+    },
+    {
+      "domain": "ecommerce_marketplace",
+      "hard": 1,
+      "soft": 0,
+      "total": 1
+    },
+    {
+      "domain": "mobility_automotive",
       "hard": 1,
       "soft": 0,
       "total": 1
@@ -210,29 +234,44 @@
     },
     {
       "seniority": "mid",
+      "years_min": 3.0,
+      "count": 1
+    },
+    {
+      "seniority": "mid",
+      "years_min": 5.0,
+      "count": 2
+    },
+    {
+      "seniority": "mid_senior",
       "years_min": 5.0,
       "count": 1
     },
     {
       "seniority": "senior",
       "years_min": 4.0,
-      "count": 1
+      "count": 3
     },
     {
       "seniority": "unknown",
       "years_min": 3.0,
-      "count": 1
+      "count": 2
     }
   ],
   "industry_experience_bubble": [
     {
       "industry": "consumer_apps",
       "years_min": 3.0,
-      "count": 1
+      "count": 2
     },
     {
       "industry": "consumer_apps",
       "years_min": 4.0,
+      "count": 2
+    },
+    {
+      "industry": "ecommerce_marketplace",
+      "years_min": 5.0,
       "count": 1
     },
     {
@@ -241,18 +280,28 @@
       "count": 1
     },
     {
+      "industry": "healthtech_biotech",
+      "years_min": 3.0,
+      "count": 1
+    },
+    {
       "industry": "other",
       "years_min": 2.0,
       "count": 1
     },
     {
       "industry": "other",
-      "years_min": 5.0,
+      "years_min": 4.0,
       "count": 1
+    },
+    {
+      "industry": "other",
+      "years_min": 5.0,
+      "count": 2
     }
   ],
   "years_experience": {
-    "median": 3.0,
+    "median": 4.0,
     "buckets": [
       {
         "label": "0-2",
@@ -260,7 +309,7 @@
       },
       {
         "label": "3-5",
-        "count": 3
+        "count": 9
       },
       {
         "label": "6-8",
@@ -271,42 +320,78 @@
         "count": 0
       }
     ],
-    "n_extractable": 5
+    "n_extractable": 11
   },
   "ai": {
-    "n_enriched": 18,
-    "n_ai_focus": 7,
-    "n_ai_skills": 6,
-    "ai_focus_pct": 39,
-    "ai_skills_pct": 33
+    "n_enriched": 37,
+    "n_ai_focus": 18,
+    "n_ai_skills": 16,
+    "ai_focus_pct": 49,
+    "ai_skills_pct": 43
   },
   "source": [
     {
       "label": "jsearch",
-      "count": 12
+      "count": 27
+    },
+    {
+      "label": "arbeitnow",
+      "count": 7
     },
     {
       "label": "ats",
       "count": 6
-    },
-    {
-      "label": "arbeitnow",
-      "count": 3
     }
   ],
   "companies": {
     "top20": [
       {
-        "label": "Delivery Hero",
-        "count": 3
+        "label": "Alphapet Ventures GmbH",
+        "count": 4
       },
       {
-        "label": "Alphapet Ventures GmbH",
+        "label": "Delivery Hero",
         "count": 3
       },
       {
         "label": "Scalable Capital",
         "count": 2
+      },
+      {
+        "label": "Deutsche Bahn AG",
+        "count": 2
+      },
+      {
+        "label": "Helsing",
+        "count": 2
+      },
+      {
+        "label": "DeepRec.ai",
+        "count": 2
+      },
+      {
+        "label": "bamtoo GmbH",
+        "count": 2
+      },
+      {
+        "label": "constellr GmbH",
+        "count": 2
+      },
+      {
+        "label": "Beat 81",
+        "count": 2
+      },
+      {
+        "label": "BearingPoint",
+        "count": 2
+      },
+      {
+        "label": "zollsoft GmbH",
+        "count": 2
+      },
+      {
+        "label": "Speira GmbH",
+        "count": 1
       },
       {
         "label": "Raisin",
@@ -317,53 +402,33 @@
         "count": 1
       },
       {
-        "label": "Deutsche Bahn AG",
-        "count": 1
-      },
-      {
-        "label": "Speira GmbH",
-        "count": 1
-      },
-      {
-        "label": "DeepRec.ai",
-        "count": 1
-      },
-      {
-        "label": "Helsing",
-        "count": 1
-      },
-      {
-        "label": "bamtoo GmbH",
-        "count": 1
-      },
-      {
-        "label": "BearingPoint",
-        "count": 1
-      },
-      {
         "label": "constellrgmbh",
-        "count": 1
-      },
-      {
-        "label": "Beat 81",
-        "count": 1
-      },
-      {
-        "label": "constellr GmbH",
-        "count": 1
-      },
-      {
-        "label": "zollsoft GmbH",
         "count": 1
       },
       {
         "label": "Berlin Heart",
         "count": 1
+      },
+      {
+        "label": "Ralph",
+        "count": 1
+      },
+      {
+        "label": "Nebius",
+        "count": 1
+      },
+      {
+        "label": "gitlab",
+        "count": 1
+      },
+      {
+        "label": "TSE Systems GmbH",
+        "count": 1
       }
     ],
-    "n_companies": 16,
-    "top10_share": 15,
-    "top10_pct": 71,
-    "multi_hiring": 3
+    "n_companies": 26,
+    "top10_share": 23,
+    "top10_pct": 57,
+    "multi_hiring": 11
   }
 }
