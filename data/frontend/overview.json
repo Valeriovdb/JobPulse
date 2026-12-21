@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-12-18",
-  "n_active": 61,
-  "n_new_week": 57,
+  "last_updated": "2026-12-21",
+  "n_active": 28,
+  "n_new_week": 23,
   "senior_pct": 43,
-  "median_age_days": 1,
-  "accessible_pct": 28,
-  "entry_pct": 43,
+  "median_age_days": 0,
+  "accessible_pct": 25,
+  "entry_pct": 32,
   "language": {
-    "en_none": 17,
-    "en_plus": 6,
-    "en_must": 10,
-    "de": 22
+    "en_none": 7,
+    "en_plus": 1,
+    "en_must": 4,
+    "de": 11
   },
   "location": {
-    "berlin": 49,
-    "remote_germany": 12,
+    "berlin": 24,
+    "remote_germany": 4,
     "unclear": 0
   }
 }
