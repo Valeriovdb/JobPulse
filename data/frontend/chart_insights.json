@@ -1,55 +1,55 @@
 {
-  "generated_at": "2026-12-21T16:46:56.811247+00:00",
-  "data_version": "sha256:50c823ba267c2707",
+  "generated_at": "2026-12-22T14:54:08.572433+00:00",
+  "data_version": "sha256:ffd48652b74176c5",
   "charts": {
     "german_requirement": {
-      "title": "German Language Requirement Creates Significant Accessibility Barrier",
-      "subtitle": "A majority of roles demand German proficiency, limiting opportunities for non-German speakers.",
+      "title": "German Language Requirement Dominates Job Listings",
+      "subtitle": "A significant majority of positions require German, creating accessibility challenges for non-German speakers.",
       "source": "llm",
-      "generated_at": "2026-12-21T16:46:48.655007+00:00",
+      "generated_at": "2026-12-22T14:53:55.674920+00:00",
       "model": "gpt-4o-mini"
     },
     "pm_type": {
-      "title": "Core and Technical PMs Dominate Equally",
-      "subtitle": "A balanced pattern indicates no significant preference for either PM type.",
+      "title": "Technical PMs Dominate Despite Notable Core PM Presence",
+      "subtitle": "A significant gap exists between Technical and Core PM roles, highlighting an imbalance in project management focus.",
       "source": "llm",
-      "generated_at": "2026-12-21T16:46:49.860072+00:00",
+      "generated_at": "2026-12-22T14:53:57.348134+00:00",
       "model": "gpt-4o-mini"
     },
     "seniority": {
       "title": "Mid-level Roles Are Most Prevalent",
-      "subtitle": "Mid-level positions comprise 32% of the workforce, while senior roles account for 43%.",
+      "subtitle": "Senior plus roles are underrepresented, with a significant share of mid-level positions.",
       "source": "llm",
-      "generated_at": "2026-12-21T16:46:51.112283+00:00",
+      "generated_at": "2026-12-22T14:53:58.915688+00:00",
       "model": "gpt-4o-mini"
     },
     "work_mode": {
-      "title": "On-site Work Dominates Despite Mixed Preferences",
-      "subtitle": "A significant portion of the workforce remains unclassified, indicating uncertainty in work mode expectations.",
+      "title": "Hybrid Work Model Dominates Employee Preferences",
+      "subtitle": "A significant portion of the workforce favors hybrid arrangements over fully remote or onsite options.",
       "source": "llm",
-      "generated_at": "2026-12-21T16:46:52.398786+00:00",
+      "generated_at": "2026-12-22T14:54:02.101662+00:00",
       "model": "gpt-4o-mini"
     },
     "location": {
       "title": "Berlin Dominates Job Market Concentration",
-      "subtitle": "A significant majority of opportunities are concentrated in Berlin, limiting remote access.",
+      "subtitle": "A significant majority of opportunities are concentrated in Berlin, with minimal remote options available.",
       "source": "llm",
-      "generated_at": "2026-12-21T16:46:53.515201+00:00",
+      "generated_at": "2026-12-22T14:54:03.376545+00:00",
       "model": "gpt-4o-mini"
     },
     "ai": {
       "title": "AI Expertise is Now Mainstream in Job Market",
-      "subtitle": "Nearly half of roles demand AI skills or focus, indicating high industry reliance.",
+      "subtitle": "Half of roles demand AI as a core responsibility or skill.",
       "source": "llm",
-      "generated_at": "2026-12-21T16:46:54.360545+00:00",
+      "generated_at": "2026-12-22T14:54:04.572860+00:00",
       "model": "gpt-4o-mini"
     },
     "industry": {
-      "title": "PM demand spans multiple industries",
-      "subtitle": "Hiring is spread across industries with no single sector strongly dominant.",
-      "source": "fallback",
-      "generated_at": "2026-12-21T16:46:55.470453+00:00",
-      "model": null
+      "title": "Industry Roles Exhibit Equal Representation Across Sectors",
+      "subtitle": "No single sector dominates, but unclassified roles limit overall accessibility.",
+      "source": "llm",
+      "generated_at": "2026-12-22T14:54:07.481921+00:00",
+      "model": "gpt-4o-mini"
     }
   }
 }
