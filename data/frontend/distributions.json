@@ -1,12 +1,16 @@
 {
   "seniority": [
     {
+      "label": "junior",
+      "count": 1
+    },
+    {
       "label": "mid",
-      "count": 8
+      "count": 12
     },
     {
       "label": "senior",
-      "count": 13
+      "count": 19
     },
     {
       "label": "lead",
@@ -14,20 +18,24 @@
     },
     {
       "label": "staff",
-      "count": 4
+      "count": 5
     },
     {
       "label": "principal",
-      "count": 3
+      "count": 2
     },
     {
       "label": "unknown",
-      "count": 5
+      "count": 4
     }
   ],
   "work_mode": [
     {
       "label": "remote",
+      "count": 12
+    },
+    {
+      "label": "hybrid",
       "count": 11
     },
     {
@@ -35,30 +43,22 @@
       "count": 10
     },
     {
-      "label": "hybrid",
-      "count": 8
-    },
-    {
       "label": "onsite",
-      "count": 3
+      "count": 9
     },
     {
       "label": "hybrid_2d",
-      "count": 3
-    },
-    {
-      "label": "hybrid_3d",
-      "count": 2
+      "count": 4
     }
   ],
   "language": [
     {
-      "label": "en",
-      "count": 16
+      "label": "de",
+      "count": 22
     },
     {
-      "label": "de",
-      "count": 15
+      "label": "en",
+      "count": 18
     },
     {
       "label": "unknown",
@@ -67,12 +67,12 @@
   ],
   "german_requirement": [
     {
-      "label": "not_mentioned",
-      "count": 13
+      "label": "must",
+      "count": 22
     },
     {
-      "label": "must",
-      "count": 12
+      "label": "not_mentioned",
+      "count": 14
     },
     {
       "label": "unclassified",
@@ -80,33 +80,29 @@
     },
     {
       "label": "plus",
-      "count": 6
+      "count": 4
     }
   ],
   "pm_type": [
     {
       "label": "core_pm",
-      "count": 14
+      "count": 18
     },
     {
       "label": "technical",
-      "count": 13
+      "count": 11
     },
     {
       "label": "customer_facing",
-      "count": 3
+      "count": 8
     },
     {
-      "label": "data_ai",
+      "label": "platform",
       "count": 2
     },
     {
-      "label": "growth",
-      "count": 1
-    },
-    {
-      "label": "internal_ops",
-      "count": 1
+      "label": "data_ai",
+      "count": 4
     }
   ],
   "industry": [],
@@ -116,38 +112,46 @@
       "count": 11
     },
     {
-      "label": "healthtech_biotech",
-      "count": 6
-    },
-    {
       "label": "fintech_payments",
-      "count": 5
+      "count": 8
     },
     {
       "label": "other",
-      "count": 3
+      "count": 5
+    },
+    {
+      "label": "healthtech_biotech",
+      "count": 5
     },
     {
       "label": "mobility_automotive",
-      "count": 3
-    },
-    {
-      "label": "consumer_apps",
-      "count": 1
-    },
-    {
-      "label": "proptech_construction",
-      "count": 1
+      "count": 4
     },
     {
       "label": "hrtech_future_of_work",
+      "count": 2
+    },
+    {
+      "label": "ecommerce_marketplace",
+      "count": 2
+    },
+    {
+      "label": "cybersecurity",
+      "count": 1
+    },
+    {
+      "label": "media_entertainment",
+      "count": 1
+    },
+    {
+      "label": "consumer_apps",
       "count": 1
     }
   ],
   "visa_sponsorship": [
     {
       "label": "unclear",
-      "count": 34
+      "count": 43
     },
     {
       "label": "no",
@@ -157,25 +161,21 @@
   "relocation_support": [
     {
       "label": "unclear",
-      "count": 33
+      "count": 43
     },
     {
       "label": "yes",
       "count": 3
-    },
-    {
-      "label": "no",
-      "count": 1
     }
   ],
   "domain_req_strength": [
     {
       "label": "hard",
-      "count": 19
+      "count": 22
     },
     {
       "label": "soft",
-      "count": 10
+      "count": 14
     },
     {
       "label": "unclear",
@@ -183,27 +183,33 @@
     },
     {
       "label": "none",
-      "count": 2
+      "count": 4
     }
   ],
   "domain_req_breakdown": [
     {
       "domain": "fintech",
-      "hard": 2,
-      "soft": 5,
-      "total": 7
-    },
-    {
-      "domain": "healthtech",
-      "hard": 1,
-      "soft": 3,
-      "total": 4
+      "hard": 3,
+      "soft": 6,
+      "total": 9
     },
     {
       "domain": "saas_b2b_software",
-      "hard": 4,
+      "hard": 6,
       "soft": 0,
-      "total": 4
+      "total": 6
+    },
+    {
+      "domain": "healthtech",
+      "hard": 0,
+      "soft": 3,
+      "total": 3
+    },
+    {
+      "domain": "mobility_automotive",
+      "hard": 3,
+      "soft": 0,
+      "total": 3
     },
     {
       "domain": "banking_financial_services",
@@ -212,25 +218,13 @@
       "total": 2
     },
     {
-      "domain": "mobility_automotive",
-      "hard": 2,
-      "soft": 0,
-      "total": 2
-    },
-    {
-      "domain": "ai_ml_data_products",
-      "hard": 1,
-      "soft": 0,
-      "total": 1
-    },
-    {
       "domain": "enterprise_internal_tools",
       "hard": 1,
       "soft": 0,
       "total": 1
     },
     {
-      "domain": "logistics_supply_chain",
+      "domain": "ecommerce_marketplace",
       "hard": 1,
       "soft": 0,
       "total": 1
@@ -243,18 +237,23 @@
       "count": 1
     },
     {
-      "seniority": "head",
-      "years_min": 8.0,
-      "count": 1
-    },
-    {
       "seniority": "lead",
       "years_min": 5.0,
-      "count": 1
+      "count": 2
     },
     {
       "seniority": "mid",
       "years_min": 2.0,
+      "count": 2
+    },
+    {
+      "seniority": "mid",
+      "years_min": 3.0,
+      "count": 1
+    },
+    {
+      "seniority": "mid",
+      "years_min": 4.0,
       "count": 1
     },
     {
@@ -264,8 +263,13 @@
     },
     {
       "seniority": "senior",
+      "years_min": 3.0,
+      "count": 2
+    },
+    {
+      "seniority": "senior",
       "years_min": 5.0,
-      "count": 5
+      "count": 8
     },
     {
       "seniority": "senior",
@@ -279,23 +283,28 @@
     },
     {
       "seniority": "senior",
+      "years_min": 8.0,
+      "count": 1
+    },
+    {
+      "seniority": "senior",
       "years_min": 10.0,
       "count": 1
     },
     {
       "seniority": "staff",
+      "years_min": 5.0,
+      "count": 1
+    },
+    {
+      "seniority": "staff",
       "years_min": 6.0,
-      "count": 2
+      "count": 1
     },
     {
       "seniority": "staff",
       "years_min": 7.0,
-      "count": 1
-    },
-    {
-      "seniority": "staff",
-      "years_min": 8.0,
-      "count": 1
+      "count": 2
     },
     {
       "seniority": "unknown",
@@ -305,33 +314,48 @@
   ],
   "industry_experience_bubble": [
     {
-      "industry": "fintech_payments",
-      "years_min": 5.0,
-      "count": 2
-    },
-    {
-      "industry": "fintech_payments",
+      "industry": "cybersecurity",
       "years_min": 8.0,
       "count": 1
     },
     {
-      "industry": "healthtech_biotech",
+      "industry": "ecommerce_marketplace",
       "years_min": 3.0,
       "count": 1
     },
     {
+      "industry": "ecommerce_marketplace",
+      "years_min": 5.0,
+      "count": 1
+    },
+    {
+      "industry": "fintech_payments",
+      "years_min": 4.0,
+      "count": 1
+    },
+    {
+      "industry": "fintech_payments",
+      "years_min": 5.0,
+      "count": 4
+    },
+    {
+      "industry": "healthtech_biotech",
+      "years_min": 3.0,
+      "count": 2
+    },
+    {
       "industry": "healthtech_biotech",
       "years_min": 6.0,
       "count": 2
     },
     {
-      "industry": "healthtech_biotech",
-      "years_min": 8.0,
-      "count": 1
-    },
-    {
       "industry": "hrtech_future_of_work",
       "years_min": 6.0,
+      "count": 2
+    },
+    {
+      "industry": "mobility_automotive",
+      "years_min": 3.0,
       "count": 1
     },
     {
@@ -352,22 +376,17 @@
     {
       "industry": "saas_b2b_software",
       "years_min": 2.0,
-      "count": 1
-    },
-    {
-      "industry": "saas_b2b_software",
-      "years_min": 5.0,
-      "count": 3
-    },
-    {
-      "industry": "saas_b2b_software",
-      "years_min": 6.0,
       "count": 2
     },
     {
       "industry": "saas_b2b_software",
+      "years_min": 5.0,
+      "count": 5
+    },
+    {
+      "industry": "saas_b2b_software",
       "years_min": 7.0,
-      "count": 1
+      "count": 2
     },
     {
       "industry": "saas_b2b_software",
@@ -376,42 +395,42 @@
     }
   ],
   "years_experience": {
-    "median": 6.0,
+    "median": 5.0,
     "buckets": [
       {
         "label": "0-2",
-        "count": 1
+        "count": 2
       },
       {
         "label": "3-5",
-        "count": 9
+        "count": 18
       },
       {
         "label": "6-8",
-        "count": 9
+        "count": 8
       },
       {
         "label": "9+",
         "count": 2
       }
     ],
-    "n_extractable": 21
+    "n_extractable": 30
   },
   "ai": {
-    "n_enriched": 34,
-    "n_ai_focus": 20,
-    "n_ai_skills": 20,
-    "ai_focus_pct": 59,
-    "ai_skills_pct": 59
+    "n_enriched": 43,
+    "n_ai_focus": 26,
+    "n_ai_skills": 25,
+    "ai_focus_pct": 60,
+    "ai_skills_pct": 58
   },
   "source": [
     {
       "label": "jsearch",
-      "count": 22
+      "count": 33
     },
     {
       "label": "arbeitnow",
-      "count": 9
+      "count": 7
     },
     {
       "label": "ats",
@@ -426,10 +445,10 @@
       },
       {
         "label": "EMIL Group GmbH",
-        "count": 3
+        "count": 4
       },
       {
-        "label": "SWARCO AG",
+        "label": "Hilobyaktiia",
         "count": 2
       },
       {
@@ -437,73 +456,73 @@
         "count": 2
       },
       {
+        "label": "Adsquare",
+        "count": 2
+      },
+      {
+        "label": "SWARCO AG",
+        "count": 2
+      },
+      {
+        "label": "GRUNDFOS",
+        "count": 2
+      },
+      {
+        "label": "Finanzfluss",
+        "count": 2
+      },
+      {
+        "label": "EMIL Group",
+        "count": 2
+      },
+      {
         "label": "Cofinproag",
         "count": 2
-      },
-      {
-        "label": "Hilobyaktiia",
-        "count": 2
-      },
-      {
-        "label": "gitlab",
-        "count": 1
-      },
-      {
-        "label": "Lucanet",
-        "count": 1
-      },
-      {
-        "label": "Planet",
-        "count": 1
-      },
-      {
-        "label": "SkyCell AG",
-        "count": 1
-      },
-      {
-        "label": "D4L data4life gGmbH",
-        "count": 1
-      },
-      {
-        "label": "Lovehoney Group",
-        "count": 1
-      },
-      {
-        "label": "Hostaway",
-        "count": 1
-      },
-      {
-        "label": "BITMARCK",
-        "count": 1
-      },
-      {
-        "label": "Deutsche Bahn AG",
-        "count": 1
-      },
-      {
-        "label": "Finmas GmbH",
-        "count": 1
-      },
-      {
-        "label": "Epassi",
-        "count": 1
       },
       {
         "label": "Lyft",
         "count": 1
       },
       {
-        "label": "Adsquare",
+        "label": "Insider One",
         "count": 1
       },
       {
-        "label": "Insider One",
+        "label": "Michael Page",
+        "count": 1
+      },
+      {
+        "label": "Medwing",
+        "count": 1
+      },
+      {
+        "label": "emagine Polska",
+        "count": 1
+      },
+      {
+        "label": "zollsoft GmbH",
+        "count": 1
+      },
+      {
+        "label": "HireLane",
+        "count": 1
+      },
+      {
+        "label": "Pergolux",
+        "count": 1
+      },
+      {
+        "label": "mobile.de",
+        "count": 1
+      },
+      {
+        "label": "IDnow",
         "count": 1
       }
     ],
-    "n_companies": 28,
-    "top10_share": 19,
-    "top10_pct": 51,
-    "multi_hiring": 6
+    "n_companies": 32,
+    "top10_share": 24,
+    "top10_pct": 52,
+    "multi_hiring": 10
   }
 }

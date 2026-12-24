@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-23T14:45:55.973617+00:00",
-  "data_version": "sha256:49d1525f09a8ec68",
+  "generated_at": "2026-12-24T14:46:59.354129+00:00",
+  "data_version": "sha256:0644784a2251e4bf",
   "charts": {
     "german_requirement": {
-      "title": "German Language Requirement is Nearly Balanced",
-      "subtitle": "A slight majority of roles do not require German, but significant unclassified positions exist.",
+      "title": "German Language Requirement Creates Significant Job Barriers",
+      "subtitle": "Nearly half of positions demand German, limiting accessibility for non-speakers.",
       "source": "llm",
-      "generated_at": "2026-12-23T14:45:47.213134+00:00",
+      "generated_at": "2026-12-24T14:46:50.613033+00:00",
       "model": "gpt-4o-mini"
     },
     "pm_type": {
-      "title": "Core PMs Lead, But Technical PMs Close Behind",
-      "subtitle": "A narrow gap highlights a competitive landscape for product management roles.",
+      "title": "Core PMs Dominate, Leaving Technical Roles Behind",
+      "subtitle": "A significant gap exists between Core and Technical PM roles, highlighting an imbalance in the market.",
       "source": "llm",
-      "generated_at": "2026-12-23T14:45:48.478102+00:00",
+      "generated_at": "2026-12-24T14:46:51.817589+00:00",
       "model": "gpt-4o-mini"
     },
     "seniority": {
-      "title": "Senior Roles Dominate the Workforce",
-      "subtitle": "Over half of the positions are filled by senior-level professionals, indicating a strong senior-heavy market.",
+      "title": "Senior Roles Dominate Workforce Composition",
+      "subtitle": "Over half of the workforce consists of senior-level positions, indicating a strong senior-heavy environment.",
       "source": "llm",
-      "generated_at": "2026-12-23T14:45:49.905434+00:00",
+      "generated_at": "2026-12-24T14:46:53.132857+00:00",
       "model": "gpt-4o-mini"
     },
     "work_mode": {
       "title": "Hybrid Work Model Dominates Employee Preferences",
-      "subtitle": "A significant portion of the workforce favors hybrid arrangements over remote or on-site options.",
+      "subtitle": "A significant portion of the workforce favors a flexible hybrid approach over fully remote or onsite arrangements.",
       "source": "llm",
-      "generated_at": "2026-12-23T14:45:51.028275+00:00",
+      "generated_at": "2026-12-24T14:46:54.346219+00:00",
       "model": "gpt-4o-mini"
     },
     "location": {
-      "title": "Majority of Opportunities Concentrated in Berlin",
-      "subtitle": "A significant portion of roles remains accessible remotely, enhancing market reach.",
+      "title": "Berlin Dominates Job Market Concentration",
+      "subtitle": "A significant majority of opportunities are concentrated in Berlin, with remote options remaining limited.",
       "source": "llm",
-      "generated_at": "2026-12-23T14:45:52.214428+00:00",
+      "generated_at": "2026-12-24T14:46:55.580212+00:00",
       "model": "gpt-4o-mini"
     },
     "ai": {
-      "title": "AI Expertise is Now Mainstream in Job Market",
-      "subtitle": "59% of roles require AI skills, indicating high demand for AI-focused expertise.",
+      "title": "AI Expertise is Becoming Mainstream",
+      "subtitle": "A significant majority of roles now demand AI focus and skills, indicating high market demand.",
       "source": "llm",
-      "generated_at": "2026-12-23T14:45:53.541389+00:00",
+      "generated_at": "2026-12-24T14:46:56.722952+00:00",
       "model": "gpt-4o-mini"
     },
     "industry": {
-      "title": "Industry Roles Exhibit Equal Representation",
-      "subtitle": "All sectors maintain a balanced presence, highlighting a diverse workforce despite unclassified roles.",
+      "title": "Industry Roles Exhibit Equal Representation Across Sectors",
+      "subtitle": "No single sector dominates, but unclassified roles limit overall accessibility.",
       "source": "llm",
-      "generated_at": "2026-12-23T14:45:54.767850+00:00",
+      "generated_at": "2026-12-24T14:46:57.851870+00:00",
       "model": "gpt-4o-mini"
     }
   }
