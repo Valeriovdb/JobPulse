@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-24T14:46:59.354129+00:00",
-  "data_version": "sha256:0644784a2251e4bf",
+  "generated_at": "2026-12-25T14:40:04.703460+00:00",
+  "data_version": "sha256:a7e8746bcf277415",
   "charts": {
     "german_requirement": {
-      "title": "German Language Requirement Creates Significant Job Barriers",
-      "subtitle": "Nearly half of positions demand German, limiting accessibility for non-speakers.",
+      "title": "German Language Requirement Creates Significant Barrier",
+      "subtitle": "A majority of positions demand German proficiency, limiting accessibility for non-German speakers.",
       "source": "llm",
-      "generated_at": "2026-12-24T14:46:50.613033+00:00",
+      "generated_at": "2026-12-25T14:39:57.795246+00:00",
       "model": "gpt-4o-mini"
     },
     "pm_type": {
-      "title": "Core PMs Dominate, Leaving Technical Roles Behind",
-      "subtitle": "A significant gap exists between Core and Technical PM roles, highlighting an imbalance in the market.",
+      "title": "Core PMs Lead, But Technical Roles Trail Behind",
+      "subtitle": "A notable gap exists between Core and Technical PM roles, indicating potential constraints in talent accessibility.",
       "source": "llm",
-      "generated_at": "2026-12-24T14:46:51.817589+00:00",
+      "generated_at": "2026-12-25T14:39:58.604328+00:00",
       "model": "gpt-4o-mini"
     },
     "seniority": {
-      "title": "Senior Roles Dominate Workforce Composition",
-      "subtitle": "Over half of the workforce consists of senior-level positions, indicating a strong senior-heavy environment.",
+      "title": "Senior Roles Dominate Market Landscape",
+      "subtitle": "With 47% of positions held by senior professionals, the market reflects a strong senior presence despite mixed signals.",
       "source": "llm",
-      "generated_at": "2026-12-24T14:46:53.132857+00:00",
+      "generated_at": "2026-12-25T14:39:59.643283+00:00",
       "model": "gpt-4o-mini"
     },
     "work_mode": {
-      "title": "Hybrid Work Model Dominates Employee Preferences",
-      "subtitle": "A significant portion of the workforce favors a flexible hybrid approach over fully remote or onsite arrangements.",
+      "title": "On-site Work Dominates Flexible Arrangements",
+      "subtitle": "A significant portion of employees still prefer on-site work over remote and hybrid options.",
       "source": "llm",
-      "generated_at": "2026-12-24T14:46:54.346219+00:00",
+      "generated_at": "2026-12-25T14:40:00.745186+00:00",
       "model": "gpt-4o-mini"
     },
     "location": {
       "title": "Berlin Dominates Job Market Concentration",
       "subtitle": "A significant majority of opportunities are concentrated in Berlin, with remote options remaining limited.",
       "source": "llm",
-      "generated_at": "2026-12-24T14:46:55.580212+00:00",
+      "generated_at": "2026-12-25T14:40:01.683505+00:00",
       "model": "gpt-4o-mini"
     },
     "ai": {
       "title": "AI Expertise is Becoming Mainstream",
-      "subtitle": "A significant majority of roles now demand AI focus and skills, indicating high market demand.",
+      "subtitle": "Over half of roles now require AI as a core responsibility or essential skills.",
       "source": "llm",
-      "generated_at": "2026-12-24T14:46:56.722952+00:00",
+      "generated_at": "2026-12-25T14:40:02.824719+00:00",
       "model": "gpt-4o-mini"
     },
     "industry": {
       "title": "Industry Roles Exhibit Equal Representation Across Sectors",
       "subtitle": "No single sector dominates, but unclassified roles limit overall accessibility.",
       "source": "llm",
-      "generated_at": "2026-12-24T14:46:57.851870+00:00",
+      "generated_at": "2026-12-25T14:40:03.771233+00:00",
       "model": "gpt-4o-mini"
     }
   }
